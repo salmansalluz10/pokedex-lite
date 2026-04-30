@@ -1,0 +1,50 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.button-start:hover{
+    background-color: darkgreen;
+    color: white;
+    transition: 0.5s;
+}
+
+.custom-card {
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: scale(1.05);      
+}
+
+
+.custom-placeholder {
+  color: white 
+}
+
+.custom-placeholder::placeholder {
+  color: white 
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.poke-btn{
+ transition: transform 0.3s ease;
+}
+
+.poke-btn:hover{
+  animation: spin 0.5s linear infinite;
+  cursor: pointer;
+}
+
+
+
